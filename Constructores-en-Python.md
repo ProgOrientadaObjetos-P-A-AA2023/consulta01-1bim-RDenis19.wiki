@@ -12,4 +12,9 @@ Ejemplo:
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-RDenis19/assets/115793603/1dddfcd6-011b-4bd9-b370-1e813eab8952)
 
+Referencias:
+* https://elblogpython.com/programacion-orientada-a-objetos-con-python/constructores-en-python/
+* https://pythonprogramminglanguage.com/constructor/
+* https://keepcoding.io/blog/como-definir-un-constructor-en-python/
+
 
